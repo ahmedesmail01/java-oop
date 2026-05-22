@@ -14,7 +14,7 @@ public class Main {
      */
     public static void main(String[] args) {
         // Print a welcoming message to the console
-        User Ahmed = new User("ahmed", 27);
+        User Ahmed = new User("ahmed", 27, User.MemberShip.Silver);
         Ahmed.hello();
     }
 }
